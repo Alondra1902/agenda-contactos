@@ -1,7 +1,9 @@
 # 📒 Agenda de Contactos
 
 ## Integrantes del equipo
-- [Tu nombre aquí]
+- De los Santos Molina Lourdes Alondra
+- Morales Ruiz Erick Leonardo
+- Toledo Velasquez Cesar Yael
 
 ## Nombre de la materia
 - Programación Web / Desarrollo Web con PHP
